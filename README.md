@@ -2,16 +2,14 @@
 
 A CLI Python tool that gets the filtered filmography of any cast/crew based on user given genres, and release year. Results can be ordered by popularity, ratings, or year.
 
+![Demo](demo/demo.gif)
+
 ## Features
 
 - Easy to use and visually appealing CLI tool.
 - Queries the TMDB database for the filmography of any cast/crew.
 - Allows for easy filtering based on genre and year
 - Easy to read and informative table output
-
-## Demo Video
-
-![Demo](demo/demo.gif)
 
 ## Getting Started
 
